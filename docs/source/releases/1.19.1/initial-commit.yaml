@@ -1,0 +1,54 @@
+Major New Functionality:
+  - title: "Add standard top level and installation files"
+    description: |
+      Standard README, release notes for initial release, and pyproject.toml
+      installation specifications.
+    files:
+      added:
+        - "README.md"
+        - "docs/source/releases/latest/initial-commit.yaml"
+        - "pyproject.toml"
+      deleted:
+        - ""
+      modified:
+        - ""
+      moved:
+        - ""
+    related-issue:
+      number: 0
+      repo_url: "https://github.com/NRLMMD-GEOIPS/geoips"
+  - title: "Add initial functionality"
+    description: |
+      Adding satpy reader plugin.
+    files:
+      added:
+        - "geoips_satpy/plugins/modules/readers/generic_satpy.py"
+        - "geoips_satpy/plugins/modules/readers/viirs_sdr_satpy_hdf5.py"
+        - "geoips_satpy/plugins/modules/output_formatters/satpy_awips_tiles.py"
+      deleted:
+        - ""
+      modified:
+        - ""
+      moved:
+        - ""
+    related-issue:
+      number: 0
+      repo_url: "https://github.com/NRLMMD-GEOIPS/geoips"
+Testing Updates:
+  - title: "Add standard test scripts"
+    description: |
+      Basic testing infrastructure, no tests directly in this repo
+      (satpy readers tested via other repositories)
+    files:
+      added:
+        - "tests/conftest.py"
+        - "tests/integration_tests/test_geoips_satpy.py"
+      deleted:
+        - ""
+      modified:
+        - ""
+      moved:
+        - ""
+    related-issue:
+      number: 0
+      repo_url: "https://github.com/NRLMMD-GEOIPS/geoips"

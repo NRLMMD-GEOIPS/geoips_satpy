@@ -1,26 +1,10 @@
     # # # This source code is subject to the license referenced at
     # # # https://github.com/NRLMMD-GEOIPS.
 
-Basic GeoIPS Plugin Template
-=============================
-
-This template repository contains everything necessary to create a fully
-compatible GeoIPS Plugin Package.  Each file within this repository contains
-appropriate modification instructions.
-
-To create your own functional plugin for GeoIPS, follow the
-[step by step instructions](./docs/source/userguide/template_instructions.rst) for
-modifying the template files within this repo.
-
-@ Once this repository has been set up properly, you can remove this "Basic
-GeoIPS Plugin Template" section in the README.md, leaving the appropriate
-content for your package's README file.
-
-
-@package@ GeoIPS Plugin
+geoips_satpy GeoIPS Plugin
 ==========================
 
-The @package@ package is a GeoIPS-compatible plugin, intended to be used within
+The geoips_satpy package is a GeoIPS-compatible plugin, intended to be used within
 the GeoIPS ecosystem.  Please see the
 [GeoIPS Documentation](https://github.com/NRLMMD-GEOIPS/geoips#readme) for
 more information on the GeoIPS plugin architecture and base infrastructure.
@@ -28,26 +12,14 @@ more information on the GeoIPS plugin architecture and base infrastructure.
 Package Overview
 -----------------
 
-The @package@ plugin provides the capability for
-
-@ Please include a brief description of what capability this package provides.
-
-@ This section should be no more than 1-2 paragraphs, if you have additional
-@ information to include, please include in a "docs" subdirectory.
-
-@ Example overview:
-
-@ The template_basic_plugin package provides template files which can be used to create
-@ a fully compatible GeoIPS plugin.  This template repository is focused on basic functionality -
-@ ie, simple readers, products, output formats, etc.  Additional template repositories will be
-@ created for more sophisticated and complicated use cases.
+The geoips_satpy plugin provides the capability for integrating satpy functionality
+within GeoIPS.
 
 System Requirements
 ---------------------
 
-* geoips >= 1.14.2
+* geoips >= 2.0
 * Test data repos contained in $GEOIPS_TESTDATA_DIR for tests to pass.
-* @ Add any additional system requirements, such as gfortran, etc
 
 IF REQUIRED: Install base geoips package
 ------------------------------------------------------------
@@ -57,28 +29,27 @@ If GeoIPS Base is not yet installed, follow the
 [installation instructions](https://github.com/NRLMMD-GEOIPS/geoips#installation)
 within the geoips source repo documentation:
 
-Install @package@ package
+Install geoips_satpy package
 ----------------------------
 ```bash
 
     # Ensure GeoIPS Python environment is enabled.
 
-    # Clone and install @package@
-    git clone https://github.com/NRLMMD-GEOIPS/@package@ $GEOIPS_PACKAGES_DIR/@package@
-    pip install -e $GEOIPS_PACKAGES_DIR/@package@
-
-    # Add any additional clone/install/setup steps here
+    # Clone and install geoips_satpy
+    git clone https://github.com/NRLMMD-GEOIPS/geoips_satpy $GEOIPS_PACKAGES_DIR/geoips_satpy
+    pip install -e $GEOIPS_PACKAGES_DIR/geoips_satpy
 ```
 
-Test @package@ installation
+Test geoips_satpy installation
 -----------------------------
 ```bash
 
     # Ensure GeoIPS Python environment is enabled.
 
     # This script will run ALL tests within this package
-    $GEOIPS_PACKAGES_DIR/@package@/tests/test_all.sh
+    cd $GEOIPS_PACKAGES_DIR/geoips_satpy
+    pytest
 
     # Individual direct test calls, for reference
-    $GEOIPS_PACKAGES_DIR/@package@/tests/scripts/<test_script_name>.sh
+    $GEOIPS_PACKAGES_DIR/geoips_satpy/tests/scripts/<test_script_name>.sh
 ```
