@@ -3,11 +3,12 @@
  | # # # This source code is subject to the license referenced at
  | # # # https://github.com/NRLMMD-GEOIPS.
 
-***************
-Getting Started
-***************
+.. _api:
 
+*************
+API Reference
+*************
 .. toctree::
-   :maxdepth: 2
+   :maxdepth: 4
 
-   template_instructions
+   geoips_satpy
