@@ -1,0 +1,16 @@
+bug fix:
+- title: 'Commit a placeholder _version.py'
+  description: |
+    ``geoips_satpy/__init__.py`` imports ``._version``, which was never committed, so
+    importing geoips_satpy from an editable install failed. Add the placeholder that
+    poetry-dynamic-versioning fills in at install time.
+  files:
+    added:
+    - 'geoips_satpy/_version.py'
+    - 'docs/source/releases/1.20.0/1.20.0-patch-add-version-placeholder.yaml'
+  related-issue:
+    number: 1564
+    repo_url: 'https://github.com/NRLMMD-GEOIPS/geoips/'
+  date:
+    start: 2026-12-14
+    finish: 2026-12-14
