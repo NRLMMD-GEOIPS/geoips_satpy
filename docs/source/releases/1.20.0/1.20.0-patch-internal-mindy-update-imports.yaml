@@ -1,0 +1,8 @@
+breaking:
+- title: Update imports for classes.readers vs modules.
+  description: |
+    geoips repo moved all modules to classes, fix imports.
+  files:
+    modified:
+    - geoips_satpy/plugins/modules/readers/viirs_sdr_satpy_hdf5.py
+
